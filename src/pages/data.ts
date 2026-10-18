@@ -20,10 +20,10 @@ import SupabaseLogo from '../assets/icons-svg/supabase.astro'
 import NodeJsLogo from '../assets/icons-svg/nodejs.astro'
 import ExpoLogo from '../assets/icons-svg/expo.astro'
 
+import OrbitVid from '../assets/projects/orbit.mp4'
 import MuseumVid from '../assets/projects/museum.mp4'
 import RadarVid from '../assets/projects/radar.mp4'
 import BpmnSmartVid from '../assets/projects/bpmnsmart.mp4'
-import DictionaryVid from '../assets/projects/dictionaryapp.mp4'
 import PlanetsVid from '../assets/projects/planets.mp4'
 import FrontendQuizVid from '../assets/projects/frontendquiz.mp4'
 
@@ -155,11 +155,21 @@ export const dataProjects = [
     image: RadarVid,
     name: 'Radar',
     description:
-      'Tablero público de amenazas naturales en curso —sismos, incendios, inundaciones, tormentas y sequías— sobre un globo interactivo. Normaliza tres fuentes oficiales (USGS, NASA EONET y GDACS) con ingesta automática, filtros por tipo, país y rango, y bilingüe EN/ES.',
+      'Tablero público de amenazas naturales en curso —sismos, incendios, inundaciones, tormentas y sequías— sobre un globo interactivo. Reúne tres fuentes oficiales (USGS, NASA EONET y GDACS) que se actualizan solas, con filtros por tipo, país y rango, y bilingüe EN/ES.',
     stack: 'Next.js 16, TypeScript, Drizzle + Postgres, MapLibre',
     role: 'Proyecto Fullstack',
     github: 'https://github.com/JhonRiv21/Radar',
     page: 'https://radar.riverogz.com/'
+  },
+  {
+    image: OrbitVid,
+    name: 'Orbit',
+    description:
+      'Globo 3D en vivo con los más de 16.000 satélites activos —la ISS, el Hubble, Starlink, GPS— calculados en el navegador con SGP4 a partir de los datos de CelesTrak. Toca un satélite para seguirlo y ver su órbita. Los datos se actualizan solos cada pocas horas y es bilingüe EN/ES.',
+    stack: 'Next.js 16, TypeScript, Drizzle + Postgres, Three.js',
+    role: 'Proyecto Fullstack',
+    github: 'https://github.com/JhonRiv21/Orbit',
+    page: 'https://orbit.riverogz.com/'
   },
   {
     image: BpmnSmartVid,
@@ -180,16 +190,6 @@ export const dataProjects = [
     role: 'Proyecto Mobile Frontend',
     github: 'https://github.com/JhonRiv21/FrontendQuiz',
     page: 'https://expo.dev/accounts/jhonrivero/projects/FrontendQuiz/builds/7e4e665b-41ad-455b-9c33-ccee66adaa91'
-  },
-  {
-    image: DictionaryVid,
-    name: 'Dictionary App',
-    description:
-      'Diccionario en inglés con búsqueda en tiempo real, pronunciación, sinónimos, ejemplos, dark mode y cambio de fuente. Integra la Free Dictionary API en una interfaz responsive y minimalista.',
-    stack: 'React + Vite, TypeScript, TailwindCSS',
-    role: 'Proyecto Frontend',
-    github: 'https://github.com/JhonRiv21/dictionary-app',
-    page: 'https://dictionary-omega-sepia.vercel.app'
   },
   {
     image: PlanetsVid,
