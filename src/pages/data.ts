@@ -21,10 +21,10 @@ import NodeJsLogo from '../assets/icons-svg/nodejs.astro'
 import ExpoLogo from '../assets/icons-svg/expo.astro'
 
 import OrbitVid from '../assets/projects/orbit.mp4'
+import HistoricalChessVid from '../assets/projects/historicalchess.mp4'
 import MuseumVid from '../assets/projects/museum.mp4'
 import RadarVid from '../assets/projects/radar.mp4'
 import BpmnSmartVid from '../assets/projects/bpmnsmart.mp4'
-import PlanetsVid from '../assets/projects/planets.mp4'
 import FrontendQuizVid from '../assets/projects/frontendquiz.mp4'
 
 export const skills = [
@@ -142,6 +142,16 @@ export const habilitiesCarousel = [
 
 export const dataProjects = [
   {
+    image: HistoricalChessVid,
+    name: 'Historical Chess',
+    description:
+      'Todos los campeonatos del mundo de ajedrez, de 1886 a 2026, partida por partida. Más de 1.100 partidas para reproducir con el análisis de Stockfish en cada jugada, la evolución del marcador y las historias de cada match. Modo oscuro, opciones de lectura accesible y bilingüe ES/EN.',
+    stack: 'Astro 7, Svelte 5, TypeScript, Stockfish',
+    role: 'Proyecto Frontend',
+    github: 'https://github.com/JhonRiv21/HistoricalChess',
+    page: 'https://historical-chess.riverogz.com/'
+  },
+  {
     image: MuseumVid,
     name: 'Museum',
     description:
@@ -190,15 +200,5 @@ export const dataProjects = [
     role: 'Proyecto Mobile Frontend',
     github: 'https://github.com/JhonRiv21/FrontendQuiz',
     page: 'https://expo.dev/accounts/jhonrivero/projects/FrontendQuiz/builds/7e4e665b-41ad-455b-9c33-ccee66adaa91'
-  },
-  {
-    image: PlanetsVid,
-    name: 'The Planets',
-    description:
-      'Sitio informativo sobre planetas del sistema solar, basado en un reto de Frontend Mentor. Cuenta con fondo animado, transiciones suaves y diseño responsive optimizado con Astro y Svelte.',
-    stack: 'Astro + Svelte, TailwindCSS',
-    role: 'Proyecto Frontend',
-    github: 'https://github.com/JhonRiv21/the-planets',
-    page: 'https://the-planets-beta.vercel.app/'
   }
 ]

@@ -54,7 +54,7 @@ import ClientRouter from "astro/components/ClientRouter.astro";
 				}
 			});
 		},
-		{ threshold: 0.2 }
+		{ rootMargin: "0px 0px -15% 0px" }
 	);
 
 	animatedSections.forEach((section) => observer.observe(section));
