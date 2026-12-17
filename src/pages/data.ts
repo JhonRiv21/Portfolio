@@ -22,10 +22,10 @@ import ExpoLogo from '../assets/icons-svg/expo.astro'
 
 import OrbitVid from '../assets/projects/orbit.mp4'
 import HistoricalChessVid from '../assets/projects/historicalchess.mp4'
+import BlockfrontVid from '../assets/projects/blockfront.mp4'
 import MuseumVid from '../assets/projects/museum.mp4'
 import RadarVid from '../assets/projects/radar.mp4'
 import BpmnSmartVid from '../assets/projects/bpmnsmart.mp4'
-import FrontendQuizVid from '../assets/projects/frontendquiz.mp4'
 
 export const skills = [
   {
@@ -152,6 +152,16 @@ export const dataProjects = [
     page: 'https://historical-chess.riverogz.com/'
   },
   {
+    image: BlockfrontVid,
+    name: 'Blockfront',
+    description:
+      'Shooter voxel en primera persona que corre en el navegador, sin registro ni descargas. Construyes, cavas y peleas contra bots en tres modos: captura la bandera, duelo por equipos y todos contra todos. Mapa destructible, TNT, tres dificultades y motor voxel propio. Se juega en computador, en español o inglés.',
+    stack: 'Three.js, Svelte 5, TypeScript, Web Workers',
+    role: 'Proyecto Frontend / Videojuego',
+    github: 'https://github.com/JhonRiv21/BlockFront',
+    page: 'https://blockfront.riverogz.com/'
+  },
+  {
     image: MuseumVid,
     name: 'Museum',
     description:
@@ -190,15 +200,5 @@ export const dataProjects = [
     role: 'Proyecto Fullstack',
     github: 'https://github.com/JhonRiv21/BPMNSmart',
     page: 'https://bpmn-smart.vercel.app/'
-  },
-  {
-    image: FrontendQuizVid,
-    name: 'FrontendQuiz',
-    description:
-      'App móvil educativa para evaluar conocimientos de frontend (HTML, CSS, JS, accesibilidad) mediante quizzes interactivos. Soporta progreso persistente, animaciones y navegación fluida.',
-    stack: 'React Native + Expo',
-    role: 'Proyecto Mobile Frontend',
-    github: 'https://github.com/JhonRiv21/FrontendQuiz',
-    page: 'https://expo.dev/accounts/jhonrivero/projects/FrontendQuiz/builds/7e4e665b-41ad-455b-9c33-ccee66adaa91'
   }
 ]
